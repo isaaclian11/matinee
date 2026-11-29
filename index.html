@@ -175,6 +175,16 @@ h2 { margin:6px 0 0; font-size:clamp(36px, 5.4vw, 56px); line-height:1.07; font-
 .tip p b { color:var(--label); font-weight:600; }
 .keys { display:grid; grid-template-columns:auto 1fr; gap:12px 14px; align-items:center; margin-top:14px; font-size:15px; color:var(--label2); }
 
+.shot { grid-column:1 / -1; margin:0 0 6px; }
+.shot img { display:block; width:100%; height:auto; border-radius:14px; background:#111;
+  box-shadow:0 0 0 1px rgba(255,255,255,.1), 0 30px 80px rgba(0,0,0,.55); }
+.shot figcaption { margin-top:12px; font-size:14px; color:var(--label3); text-align:center; }
+.pair { display:grid; grid-template-columns:1fr; gap:34px; }
+.pair.remote { grid-template-columns:auto auto; justify-content:center; gap:44px; }
+.pair.remote img { width:auto; max-width:100%; height:min(560px, 70vw); }
+.pair img.phoneshot { border-radius:38px; box-shadow:0 0 0 7px #1d1d1f, 0 0 0 8px rgba(255,255,255,.14), 0 30px 80px rgba(0,0,0,.6); }
+.pair figure { margin:0; }
+
 /* faq */
 .faq { margin-top:36px; border-top:.5px solid var(--sep); }
 details { border-bottom:.5px solid var(--sep); }
@@ -197,6 +207,9 @@ footer a { color:var(--label2); }
   .tabs { display:flex; border-radius:22px; }
   .tabs button { flex:1 1 40%; }
   .howto { padding:6px 22px; }
+  .pair { grid-template-columns:1fr; }
+  .pair.remote { grid-template-columns:1fr; justify-items:center; }
+  .pair.remote img { height:auto; max-height:480px; }
   .small { grid-template-columns:repeat(2, minmax(0,1fr)); }
   nav .links a:not(.pill) { display:none; }
   .phone { display:none; }
@@ -329,6 +342,8 @@ footer a { color:var(--label2); }
     </div>
 
     <div class="panel" role="tabpanel" id="p-tv" aria-labelledby="t-tv">
+      <figure class="shot"><img src="img/library.jpg" width="1800" height="1097" loading="lazy" alt="Matinee's window: TVs in the sidebar, Continue Watching and All Videos in the library">
+        <figcaption>Your library, with the TVs Matinee found listed in the sidebar.</figcaption></figure>
       <ol class="howto">
         <li><h3>Add your videos.</h3><p>Drag movies or whole folders into the Matinee window, or click <kbd>Add Videos</kbd> (<kbd>⌘O</kbd>).</p></li>
         <li><h3>Choose your TV.</h3><p>TVs on your Wi-Fi appear in the sidebar under <kbd>On a TV</kbd>. Click the one you want to watch on.</p></li>
@@ -341,6 +356,10 @@ footer a { color:var(--label2); }
     </div>
 
     <div class="panel" role="tabpanel" id="p-party" aria-labelledby="t-party" hidden>
+      <div class="shot pair">
+        <figure><img src="img/party.jpg" width="1800" height="980" loading="lazy" alt="Matinee during a live watch party, with three friends watching"><figcaption>On your Mac: the party is live and three friends have joined.</figcaption></figure>
+        <figure><img src="img/guest-player.jpg" width="1800" height="1075" loading="lazy" alt="The watch party in a friend's web browser"><figcaption>What friends see in their browser.</figcaption></figure>
+      </div>
       <ol class="howto">
         <li><h3>Select Watch Together.</h3><p>It's in the sidebar under <kbd>With Friends</kbd>. Then select the video you want to watch.</p></li>
         <li><h3>Start the party.</h3><p>For friends outside your home, turn on <kbd>Share over the internet</kbd>. Then click <kbd>Start Watch Party</kbd>.</p></li>
@@ -354,8 +373,12 @@ footer a { color:var(--label2); }
     </div>
 
     <div class="panel" role="tabpanel" id="p-remote" aria-labelledby="t-remote" hidden>
+      <div class="shot pair remote">
+        <figure><img src="img/remote-code.jpg" width="700" height="960" alt="The Phone Remote panel in Matinee, showing a code to scan"><figcaption>Turn it on and scan the code…</figcaption></figure>
+        <figure><img class="phoneshot" src="img/remote-phone.jpg" width="554" height="1200" alt="The Matinee remote on a phone"><figcaption>…and your phone is the remote.</figcaption></figure>
+      </div>
       <ol class="howto">
-        <li><h3>Click Phone Remote.</h3><p>It's in the toolbar at the top of the Matinee window.</p></li>
+        <li><h3>Turn on Phone Remote.</h3><p>Click the phone button in the toolbar at the top of the Matinee window, then turn on <kbd>Phone Remote</kbd>.</p></li>
         <li><h3>Scan the code.</h3><p>Point your phone's camera at the code and tap the link. Your phone needs to be on the same Wi-Fi as your Mac.</p></li>
         <li><h3>Control from the couch.</h3><p>Pick a TV at the top, choose something from your library, then play, pause and skip.</p></li>
       </ol>
