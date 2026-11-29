@@ -9,11 +9,10 @@ Requires a Mac with Apple silicon running macOS 14 Sonoma or later.
 ## Installing
 
 1. Open `Matinee.dmg` and drag Matinee to Applications.
-2. Open Matinee. macOS says it can't check it for malicious software; click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Matinee.
-4. When asked, allow **Local Network** access so Matinee can find your TVs.
+2. Open Matinee and click **Open** when macOS asks.
+3. When asked, allow **Local Network** access so Matinee can find your TVs.
 
-You only do this once.
+Matinee is signed with a Developer ID and notarized by Apple.
 
 ## Open-source software
 
